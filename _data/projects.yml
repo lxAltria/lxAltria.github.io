@@ -7,6 +7,10 @@
 #   url          Optional project page.
 #   role         PI | Co-PI | Site PI | Senior Personnel | ...
 #   lead_pi      Lead investigator.
+#   site_pis     Optional list of PIs at the other institutions on a
+#                "Collaborative Research" award -- each site holds its own
+#                award with its own PI, so these are NOT co-PIs. Not
+#                inferable from anywhere else; record them per award.
 #   sponsor      NSF | DOE ASCR | DOE ECP | ANL | ORNL DRD | ...
 #   award_id     Optional; e.g. "2504255" -> links to the NSF award page.
 #   prior_award_id  Optional; shown as "transferred from <id>" when an award
@@ -16,6 +20,9 @@
 #                "$5.75M/year". Kept verbatim: several awards are per-year and
 #                a numeric field lost that. Add a numeric field alongside it if
 #                you ever want totals.
+#   sole_pi      true when Xin is the only PI, so the whole award is his
+#                share. Set it rather than leaving the share to be inferred
+#                from the absence of a "(my share ...)" clause.
 #   start / end  "YYYY-MM". Drives sorting and the active/completed split.
 #   image        Path under /img.
 #   description  Free text.
@@ -53,6 +60,7 @@
   lead_pi: "Xin Liang"
   sponsor: "NSF"
   amount: "$500K"
+  sole_pi: true
   start: "2025-07"
   end: "2030-06"
   image: "/img/datapoly.png"
@@ -88,6 +96,7 @@
   lead_pi: "Xin Liang"
   sponsor: "NSF"
   amount: "$280K"
+  sole_pi: true
   start: "2024-02"
   end: "2026-01"
   image: "/img/rii.png"
@@ -121,6 +130,7 @@
   url: https://www.sci.utah.edu/~beiwang/topocompression/index.html
   role: "PI"
   lead_pi: "Xin Liang"
+  site_pis: [Hanqi Guo, Bei Wang]
   sponsor: "NSF"
   amount: "$600K (my share: $200K)"
   start: "2023-09"
@@ -159,6 +169,7 @@
   prior_award_id: "2311756"
   role: "PI"
   lead_pi: "Xin Liang"
+  site_pis: [Qing Liu, Xubin He]
   sponsor: "NSF"
   amount: "$600K (my share: $240K)"
   start: "2023-08"
@@ -222,6 +233,7 @@
   lead_pi: "Xin Liang"
   sponsor: "ANL"
   amount: "$231K"
+  sole_pi: true
   start: "2022-10"
   end: "2025-09"
   image: "/img/feature_reg.png"
@@ -242,6 +254,7 @@
   lead_pi: "Xin Liang"
   sponsor: "NSF"
   amount: "$175K"
+  sole_pi: true
   start: "2022-06"
   end: "2025-03"
   image: "/img/nek_fp.png"
@@ -272,6 +285,7 @@
   lead_pi: "Xin Liang"
   sponsor: "ORNL DRD"
   amount: "$640K"
+  sole_pi: true
   start: "2020-10"
   end: "2022-09"
   image: "/img/drd.png"

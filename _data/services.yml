@@ -35,9 +35,18 @@
 
 - label: Program Committee
   entries:
+    - name: ACM/IEEE International Conference for High Performance Computing, Networking, Storage and Analysis
+      short: SC
+      years: [2027, 2022]
     - name: IEEE International Parallel & Distributed Processing Symposium
       short: IPDPS
-      years: [2026]
+      years: [2027]
+    - name: ACM International Symposium on High-Performance Parallel and Distributed Computing
+      short: HPDC
+      years: [2027]
+    - name: IEEE/IFIP International Conference on Dependable Systems and Networks
+      short: DSN
+      years: [2027]
     - name: IEEE International Conference on Big Data
       short: BigData
       years: [2026, 2025, 2024, 2023, 2022]
@@ -58,9 +67,6 @@
     - name: International Conference on Parallel Processing
       short: ICPP
       years: [2023]
-    - name: ACM/IEEE International Conference for High Performance Computing, Networking, Storage and Analysis
-      short: SC
-      years: [2022]
     - name: ACM International Conference on Information and Knowledge Management
       short: CIKM
       years: [2022]

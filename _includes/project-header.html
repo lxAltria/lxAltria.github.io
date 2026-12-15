@@ -21,6 +21,9 @@ Usage: {% include project-header.html proj=p %}
           {%- if p.role %}
           <li>Role: {{ p.role }}{% if p.lead_pi and p.lead_pi != "Xin Liang" %} (Lead PI: {{ p.lead_pi }}){% endif %}</li>
           {%- endif %}
+          {%- if p.site_pis %}
+          <li>Site PIs: {{ p.site_pis | join: ", " }}</li>
+          {%- endif %}
           {%- if p.participants %}
           <li>Participants: {{ p.participants | join: ", " }}</li>
           {%- endif %}

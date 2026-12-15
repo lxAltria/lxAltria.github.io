@@ -12,9 +12,25 @@
 #          correct by hand as needed. Lets one file drive several views.
 # ---------------------------------------------------------------------------
 
+- date: 2026-11-22
+  tags: [paper]
+  text: "One paper has been accepted by DCC'27. Congratulations to Mingze!"
+
+- date: 2026-11-20
+  tags: [award]
+  text: "Xuan has been selected for <b><a href=\"https://risingstars.cs.washington.edu/\">Rising Stars in EECS 2026-2027</a></b>, hosted by the University of Washington, and will join the workshop in Seattle in January 2027. Congratulations, Xuan!"
+
+- date: 2026-11-07
+  tags: [award]
+  text: "Mingze has been selected for <b><a href=\"https://bigdataieee.org/BigData2026/calls/future-faculty-highlights/\">IEEE BigData 2026 Future Faculty Highlights</a></b> and will give a Rising Star Job Talk at the conference. Congratulations, Mingze!"
+
+- date: 2026-10-22
+  tags: [paper]
+  text: "One paper has been accepted by BigData'26."
+
 - date: 2026-09-22
   tags: [award]
-  text: "Our paper EXaCTz has been selected as the <b>Best Paper Award</b> in VIS'26. Congratulations to the team!"
+  text: "Our paper EXaCTz has received the <b>Best Paper Award</b> in VIS'26. Congratulations to the team!"
 
 - date: 2026-09-09
   tags: [award]
@@ -38,11 +54,11 @@
 
 - date: 2026-04-28
   tags: [student]
-  text: "Pu has accepted an offer from University of Texas Rio Grand Valley and will start as a tenure-track Assistant Professor there on August. Congratulations to Prof. Pu!"
+  text: "Pu has accepted an offer from University of Texas Rio Grand Valley and will start as a tenure-track Assistant Professor there on August. Congratulations to Prof. Jiao!"
 
 - date: 2026-04-27
   tags: [student]
-  text: "Pu has successfully defended his PhD. Congratulations to Dr. Pu!"
+  text: "Pu has successfully defended his PhD. Congratulations to Dr. Jiao!"
 
 - date: 2026-04-26
   tags: [paper]
@@ -78,7 +94,7 @@
 
 - date: 2025-06-26
   tags: [award]
-  text: "Xuan's paper on unstructured scientific data compression has been selected as the <b>Best Paper Award</b> in IPDPS'25. Congratulations to Xuan and the team!"
+  text: "Xuan's paper on unstructured scientific data compression has received the <b>Best Paper Award</b> in IPDPS'25. Congratulations to Xuan and the team!"
 
 - date: 2025-04-28
   tags: [paper]
@@ -86,7 +102,7 @@
 
 - date: 2025-04-27
   tags: [award]
-  text: "I am very honored to receive the <b>Pigman College of Engineering Excellence in Research Award</b> (one out of all Assistant Professors in the Stanley and Karen Pigman Colledge of Engineering at the University of Kentucky). Thanks a lot for the recognition from the college!"
+  text: "I am very honored to receive the <b>Pigman College of Engineering Excellence in Research Award</b> (one out of all Assistant Professors in the Stanley and Karen Pigman College of Engineering at the University of Kentucky). Thanks a lot for the recognition from the college!"
 
 - date: 2025-04-26
   tags: [award, grant]
@@ -114,7 +130,7 @@
 
 - date: 2024-12-26
   tags: [award]
-  text: "Our paper on the <a href=\"https://ieeexplore.ieee.org/abstract/document/9866018\">SZ3 lossy compression framework</a> has been selected as the <a href=\"https://www.computer.org/publications/best-paper-award-winners\">2023 Best Paper Award from IEEE Transactions on Big Data</a> by the IEEE Computer Society Publications Board. Congratulations to the team!"
+  text: "Our paper on the <a href=\"https://ieeexplore.ieee.org/abstract/document/9866018\">SZ3 lossy compression framework</a> has received the <a href=\"https://www.computer.org/publications/best-paper-award-winners\">2023 Best Paper Award from IEEE Transactions on Big Data</a> by the IEEE Computer Society Publications Board. Congratulations to the team!"
 
 - date: 2024-11-28
   tags: [award]
