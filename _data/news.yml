@@ -12,6 +12,10 @@
 #          correct by hand as needed. Lets one file drive several views.
 # ---------------------------------------------------------------------------
 
+- date: 2026-12-18
+  tags: [paper]
+  text: "Two papers have been accepted by IPDPS'27. Congratulations to Wenbo and Xuan on leading them!"
+
 - date: 2026-11-22
   tags: [paper]
   text: "One paper has been accepted by DCC'27. Congratulations to Mingze!"
